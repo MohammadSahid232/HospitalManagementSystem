@@ -1,11 +1,3 @@
-/**
- * Hospital Management System
- * Single-file implementation for Patients, Doctors, Appointments, and Treatments.
- */
-
-/**
- * Parent class representing a person in the hospital.
- */
 class Person {
     protected int personID;
     protected String name;
@@ -27,9 +19,6 @@ class Person {
         return name;
     }
 
-    /**
-     * Displays personal details of the person.
-     */
     public void viewPersonalDetails() {
         System.out.println("ID: " + personID + ", Name: " + name + ", Age: " + age +
                 ", Gender: " + gender + ", Address: " + address + ", Contact: " + contactDetails);
